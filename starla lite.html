@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>u ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#fff0f5,#ffeef4,#fff8fb);
+overflow-x:hidden;
+color:#444;
+}
+
+/* Background bunga */
+
+.flowers{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-2;
+}
+
+.flower{
+position:absolute;
+font-size:30px;
+animation:float 10s linear infinite;
+opacity:.5;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(100vh) rotate(0deg);
+}
+
+100%{
+transform:translateY(-120vh) rotate(360deg);
+}
+
+}
+
+/* Grafiti */
+
+.graffiti{
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-1;
+opacity:.15;
+}
+
+svg{
+width:100%;
+height:100%;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.card{
+
+background:rgba(255,255,255,.65);
+backdrop-filter:blur(15px);
+
+padding:50px;
+border-radius:30px;
+
+box-shadow:0 20px 60px rgba(255,105,180,.25);
+
+max-width:700px;
+
+animation:fade 2s ease;
+
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+
+font-family:Great Vibes;
+font-size:70px;
+color:#ff4d88;
+
+margin-bottom:20px;
+
+}
+
+p{
+line-height:1.8;
+font-size:18px;
+margin-bottom:30px;
+}
+
+button{
+
+padding:16px 35px;
+
+border:none;
+border-radius:40px;
+
+background:#ff5c93;
+color:white;
+
+font-size:18px;
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+button:hover{
+
+background:#ff2b74;
+
+transform:scale(1.08);
+
+box-shadow:0 0 25px hotpink;
+
+}
+
+/* Love */
+
+#love{
+
+margin-top:30px;
+font-size:24px;
+color:#ff3c7d;
+display:none;
+
+animation:pop .7s;
+
+}
+
+@keyframes pop{
+
+0%{
+transform:scale(.4);
+opacity:0;
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+/* Footer */
+
+footer{
+
+padding:50px;
+
+text-align:center;
+
+color:#777;
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="flowers"></div>
+
+<div class="graffiti">
+
+<svg viewBox="0 0 1200 800">
+
+<!-- bunga grafiti -->
+
+<path d="M80 250
+C120 150 240 150 280 250"
+
+stroke="#ff4d88"
+fill="none"
+stroke-width="4"/>
+
+<circle cx="180" cy="200" r="20" fill="#ff9bc2"/>
+
+<path d="M950 650
+C1000 500 1100 500 1140 650"
+
+stroke="#ff4d88"
+fill="none"
+stroke-width="4"/>
+
+<circle cx="1050" cy="580" r="20" fill="#ff9bc2"/>
+
+<path d="M400 720
+C450 620 550 620 620 720"
+
+stroke="#ff7ab5"
+fill="none"
+stroke-width="4"/>
+
+<circle cx="510" cy="660" r="16" fill="#ffc4db"/>
+
+</svg>
+
+</div>
+
+<section class="hero">
+
+<div class="card">
+
+<h1>For u babe ❤️</h1>
+
+<p>
+
+<audio controls src="D:\code\code\Bazzi - Beautiful feat. Camila [Official Audio] - Bazzi.mp3"></audio>
+
+</p>
+
+
+tiap hari dipenuhi strobery,
+good vibe,
+dan matcha yang selalu tumbuh seperti bunga yang tak pernah berhenti mekar.
+
+</p>
+
+<button onclick="showLove()">
+Klik di Sini
+</button>
+
+<div id="love">
+
+ girl with a strobery 
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+>< 🌸
+
+</footer>
+
+<script>
+
+// bunga
+
+const container=document.querySelector(".flowers");
+
+const emoji=["🌸","🌺","🌷","🌹","💮","🌼"];
+
+for(let i=0;i<40;i++){
+
+const flower=document.createElement("div");
+
+flower.className="flower";
+
+flower.innerHTML=emoji[Math.floor(Math.random()*emoji.length)];
+
+flower.style.left=Math.random()*100+"%";
+
+flower.style.animationDuration=5+Math.random()*10+"s";
+
+flower.style.fontSize=20+Math.random()*30+"px";
+
+flower.style.animationDelay=Math.random()*5+"s";
+
+container.appendChild(flower);
+
+}
+
+function showLove(){
+
+document.getElementById("love").style.display="block";
+
+createHearts();
+
+}
+
+function createHearts(){
+
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤";
+
+heart.style.position="fixed";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.top="100vh";
+
+heart.style.fontSize=(20+Math.random()*40)+"px";
+
+heart.style.color="#ff4d88";
+
+heart.style.pointerEvents="none";
+
+heart.style.transition="4s linear";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+
+heart.style.transform="translateY(-120vh) rotate(720deg)";
+
+heart.style.opacity=0;
+
+},100);
+
+setTimeout(()=>{
+
+heart.remove();
+
+},4000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
